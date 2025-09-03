@@ -1,0 +1,53 @@
+{
+	"compiler": {
+		"version": "0.8.28+commit.7893614a"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/Assert.sol": "Assert"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/Assert.sol": {
+			"keccak256": "0x44dc46f6ae311052945c6841e45df86cf3cefb181411d575a0ac4d11db5bac15",
+			"license": "UNLICENSED",
+			"urls": [
+				"bzz-raw://61e0e77fd7163facabb93a39320462411ceca835611131caec0883037f506462",
+				"dweb:/ipfs/QmchVu4oREbDGhXtfsgwE78UGP8QjY69jt8nfG8MnNkMSo"
+			]
+		},
+		"contracts/List.sol": {
+			"keccak256": "0x45c737510712baada5ff53e1f590a8cc3d040365c6664db30bf720ea75ef0103",
+			"license": "UNLICENSED",
+			"urls": [
+				"bzz-raw://3b18fdea655a1b0b50bd5e6e6d5eab413be240fa3f00711ea71bf1d1a94c1eb4",
+				"dweb:/ipfs/QmYTcWnk6Qm4S5AC2LKc4vChkaSi2Z1Vd5D4W2eh8mDmhT"
+			]
+		}
+	},
+	"version": 1
+}

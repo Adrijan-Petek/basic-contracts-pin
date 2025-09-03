@@ -1,0 +1,132 @@
+{
+	"deploy": {
+		"VM:-": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"main:1": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"ropsten:3": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"rinkeby:4": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"kovan:42": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"goerli:5": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"Custom": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		}
+	},
+	"data": {
+		"bytecode": {
+			"functionDebugData": {},
+			"generatedSources": [],
+			"linkReferences": {},
+			"object": "",
+			"opcodes": "",
+			"sourceMap": ""
+		},
+		"deployedBytecode": {
+			"functionDebugData": {},
+			"generatedSources": [],
+			"immutableReferences": {},
+			"linkReferences": {},
+			"object": "",
+			"opcodes": "",
+			"sourceMap": ""
+		},
+		"gasEstimates": null,
+		"methodIdentifiers": {
+			"execute(address)": "4b64e492"
+		}
+	},
+	"abi": [
+		{
+			"inputs": [
+				{
+					"internalType": "address",
+					"name": "_submissionAddress",
+					"type": "address"
+				}
+			],
+			"name": "execute",
+			"outputs": [
+				{
+					"components": [
+						{
+							"components": [
+								{
+									"components": [
+										{
+											"internalType": "bool",
+											"name": "success",
+											"type": "bool"
+										},
+										{
+											"internalType": "string",
+											"name": "message",
+											"type": "string"
+										},
+										{
+											"internalType": "string",
+											"name": "expected",
+											"type": "string"
+										},
+										{
+											"internalType": "string",
+											"name": "actual",
+											"type": "string"
+										},
+										{
+											"internalType": "string",
+											"name": "context",
+											"type": "string"
+										}
+									],
+									"internalType": "struct List.AssertResult[]",
+									"name": "items",
+									"type": "tuple[]"
+								},
+								{
+									"internalType": "uint256",
+									"name": "length",
+									"type": "uint256"
+								}
+							],
+							"internalType": "struct List.ARList",
+							"name": "assertResults",
+							"type": "tuple"
+						},
+						{
+							"internalType": "string",
+							"name": "message",
+							"type": "string"
+						},
+						{
+							"internalType": "bool",
+							"name": "passed",
+							"type": "bool"
+						}
+					],
+					"internalType": "struct Cafe.TestResult",
+					"name": "",
+					"type": "tuple"
+				}
+			],
+			"stateMutability": "nonpayable",
+			"type": "function"
+		}
+	]
+}
